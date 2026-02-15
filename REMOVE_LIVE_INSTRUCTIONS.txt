@@ -1,0 +1,11 @@
+# Remove all live app code and navigation links
+- Delete the entire 'live' folder from your project directory.
+- Remove all navigation links to 'live/index.html' in your PHP files (home.php, songs.php, playlists.php, upload.php).
+- If you want to keep a backup, move the folder elsewhere before deleting.
+
+# To delete the folder in PowerShell:
+Remove-Item -Recurse -Force "C:\Users\Admin\Documents\xampp\htdocs\xheymusic\live"
+
+# Or delete manually in File Explorer.
+
+# After deletion, your main site will no longer reference or serve any live features.
